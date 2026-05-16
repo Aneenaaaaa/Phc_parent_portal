@@ -1,0 +1,380 @@
+
+/* -----------------------------
+   GLOBAL FONT STYLE
+------------------------------*/
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Inter", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, 
+               "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, 
+               "Helvetica Neue", sans-serif;
+  background: linear-gradient(135deg, #f8f9ff, #eef1ff);
+  color: #1a1a1a;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Improve Heading Hierarchy */
+h1, h2, h3, h4 {
+  font-weight: 600;
+  letter-spacing: -0.3px;
+}
+
+h2 {
+  font-size: 26px;
+}
+
+h3 {
+  font-size: 20px;
+}
+
+/* Improve paragraph look */
+p {
+  font-weight: 400;
+  line-height: 1.6;
+  color: #555;
+}
+
+/* Make numbers slightly stronger (stats look premium) */
+.stat-box h4,
+.days-left-box h2 {
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}/* -----------------------------
+   MAIN CONTAINER
+------------------------------*/
+.dashboard-container {
+  width: 100%;
+  max-width: 1200px;   /* centered width */
+  margin: 0 auto;
+  padding: 40px 20px;
+  background: linear-gradient(135deg, #f8f9ff, #eef1ff);
+  font-family: "Inter", sans-serif;
+  min-height: 100vh;
+}
+
+/* -----------------------------
+   WELCOME BANNER
+------------------------------*/
+.welcome-banner {
+  background: linear-gradient(90deg, #4a6cf7, #9b43f5, #ff3475);
+  padding: 35px 40px;
+  border-radius: 24px;
+  color: white;
+  margin-bottom: 35px;
+  box-shadow: 0 12px 30px rgba(80, 20, 180, 0.25);
+}
+
+.welcome-banner h2 {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.welcome-banner p {
+  margin-top: 10px;
+  opacity: 0.95;
+  font-size: 15px;
+}
+
+/* -----------------------------
+   BABY PROFILE CARD
+------------------------------*/
+.baby-profile-card {
+  background: white;
+  padding: 35px;
+  border-radius: 24px;
+  margin-bottom: 35px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+  border: 1px solid #f0f0f0;
+}
+
+.baby-profile-card h3 {
+  font-weight: 600;
+  margin-bottom: 25px;
+  font-size: 20px;
+}
+
+.baby-profile-content {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.baby-details h2 {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.baby-age {
+  margin-top: 6px;
+  color: #666;
+  font-size: 14px;
+}
+
+/* -----------------------------
+   STATS BOXES
+------------------------------*/
+.stats-row {
+  display: flex;
+  gap: 20px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.stat-box {
+  padding: 16px 20px;
+  border-radius: 18px;
+  width: 150px;
+  transition: transform 0.2s ease;
+}
+
+.stat-box:hover {
+  transform: translateY(-3px);
+}
+
+.stat-box p {
+  margin: 0;
+  color: #666;
+  font-size: 13px;
+}
+
+.stat-box h4 {
+  margin: 6px 0 0;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+/* Soft Backgrounds */
+.blue-bg { background: #edf4ff; }
+.purple-bg { background: #f5edff; }
+.pink-bg { background: #fff0f5; }
+.green-bg { background: #ecfff3; }
+
+/* -----------------------------
+   VACCINATION CARD
+------------------------------*/
+.vaccination-card {
+  background: #ffffff;
+  padding: 35px;
+  border-radius: 24px;
+  border: 1px solid #ffe3cc;
+  position: relative;
+  margin-bottom: 40px;
+  box-shadow: 0 10px 25px rgba(255, 140, 60, 0.15);
+}
+
+.vaccination-left {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+}
+
+.icon-circle {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  color: white;
+}
+
+.orange-bg {
+  background: linear-gradient(135deg, #ff7b00, #ff9f43);
+}
+
+.vaccination-card h3 {
+  margin: 0;
+  font-size: 21px;
+  font-weight: 700;
+}
+
+.vaccination-card p {
+  margin: 5px 0 12px;
+  color: #555;
+}
+
+.date-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #444;
+  font-size: 14px;
+}
+
+/* Days Left Badge */
+.days-left-box {
+  position: absolute;
+  right: 35px;
+  top: 30px;
+  background: linear-gradient(135deg, #ff7b00, #ff4d00);
+  color: white;
+  padding: 14px 18px;
+  border-radius: 18px;
+  text-align: center;
+  width: 80px;
+  box-shadow: 0 8px 20px rgba(255, 100, 0, 0.3);
+}
+
+.days-left-box h2 {
+  margin: 0;
+  font-size: 26px;
+  font-weight: 800;
+}
+
+.days-left-box p {
+  font-size: 12px;
+  margin: 0;
+}
+
+/* Button */
+.appointment-btn {
+  margin-top: 30px;
+  width: 100%;
+  padding: 15px;
+  background: linear-gradient(135deg, #ff6400, #ff8533);
+  color: white;
+  font-size: 16px;
+  border: none;
+  border-radius: 16px;
+  cursor: pointer;
+  font-weight: 600;
+  box-shadow: 0 8px 20px rgba(255, 100, 0, 0.25);
+  transition: all 0.2s ease;
+}
+
+.appointment-btn:hover {
+  transform: translateY(-2px);
+}
+
+/* -----------------------------
+   FEATURE GRID
+------------------------------*/
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin-bottom: 40px;
+}
+
+.feature-card {
+  background: white;
+  padding: 30px;
+  border-radius: 24px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+  text-align: left;
+  transition: all 0.25s ease;
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+
+.feature-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+}
+
+.feature-icon {
+  font-size: 30px;
+  margin-bottom: 15px;
+}
+
+/* Colored Borders */
+.blue-shadow { border-left: 6px solid #3f7fff; }
+.purple-shadow { border-left: 6px solid #9b43f5; }
+.pink-shadow { border-left: 6px solid #ff3475; }
+.green-shadow { border-left: 6px solid #00c26b; }
+.yellow-shadow { border-left: 6px solid #ffc400; }
+
+.blue { color: #3f7fff; }
+.purple { color: #9b43f5; }
+.pink { color: #ff3475; }
+.green { color: #00c26b; }
+.yellow { color: #ffc400; }
+
+/* -----------------------------
+   NOTIFICATIONS
+------------------------------*/
+.notifications-section {
+  background: white;
+  padding: 30px;
+  border-radius: 24px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+}
+
+.notif-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.notif-header h3 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.view-all {
+  text-decoration: none;
+  color: #3f7fff;
+  font-weight: 600;
+}
+
+.notif-card {
+  margin-top: 18px;
+  padding: 20px;
+  border-radius: 18px;
+  background: #fafbff;
+  border-left: 6px solid;
+  transition: 0.2s ease;
+}
+
+.notif-card:hover {
+  transform: translateX(4px);
+}
+
+.orange-border { border-color: #ff7b00; }
+.green-border { border-color: #00c26b; }
+
+.notif-card h4 {
+  margin: 0;
+  font-weight: 600;
+}
+
+.notif-card p {
+  margin: 6px 0 4px;
+  color: #666;
+}
+
+.time-ago {
+  font-size: 13px;
+  color: #888;
+}
+
+/* -----------------------------
+   RESPONSIVE
+------------------------------*/
+@media (max-width: 900px) {
+  .feature-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .days-left-box {
+    position: static;
+    margin-top: 20px;
+  }
+}
+
+@media (max-width: 600px) {
+  .feature-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard-container {
+    padding: 25px 15px;
+  }
+}

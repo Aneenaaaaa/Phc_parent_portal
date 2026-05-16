@@ -1,0 +1,104 @@
+.vaccine-container{
+  padding:40px;
+  background:#f4f6fb;
+}
+
+/* HEADER */
+.vaccine-header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:30px;
+}
+
+.header-buttons button{
+  margin-left:10px;
+  padding:10px 18px;
+  border:none;
+  border-radius:8px;
+  cursor:pointer;
+}
+
+.print-btn{
+  background:#2c3e50;
+  color:white;
+}
+
+.download-btn{
+  background:linear-gradient(90deg,#3b82f6,#9333ea);
+  color:white;
+}
+
+/* SUMMARY */
+.summary-card{
+  display:flex;
+  justify-content:space-between;
+  background:linear-gradient(90deg,#00c853,#00bfa5);
+  color:white;
+  padding:30px;
+  border-radius:18px;
+  margin-bottom:30px;
+}
+
+.completed{
+  text-align:center;
+}
+
+/* TABLE */
+.table-card{
+  background:white;
+  padding:25px;
+  border-radius:18px;
+  box-shadow:0 5px 20px rgba(0,0,0,.05);
+}
+
+table{
+  width:100%;
+  border-collapse:collapse;
+}
+
+th, td{
+  padding:14px;
+  text-align:left;
+  border-bottom:1px solid #eee;
+}
+
+.batch{
+  background:#eef2ff;
+  padding:6px 10px;
+  border-radius:6px;
+}
+
+/* CERTIFICATE */
+.certificate{
+  margin-top:40px;
+  background:white;
+  padding:30px;
+  border-radius:18px;
+}
+
+.cert-box{
+  border:2px dashed #ddd;
+  padding:30px;
+  text-align:center;
+  margin-top:20px;
+}
+
+.cert-list{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:10px;
+  margin:20px 0;
+}
+
+.download-big{
+  margin-top:20px;
+  width:100%;
+  padding:14px;
+  border:none;
+  border-radius:12px;
+  background:linear-gradient(90deg,#3b82f6,#9333ea);
+  color:white;
+  font-size:16px;
+  cursor:pointer;
+}

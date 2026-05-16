@@ -1,0 +1,136 @@
+.nutrition-container{
+  padding:40px;
+  background:#f5f7fb;
+}
+
+.subtitle{
+  color:gray;
+  margin-bottom:20px;
+}
+
+/* AGE CARD */
+
+.age-card{
+  background: linear-gradient(135deg,#0bbf6a,#00a6a6);
+  color:white;
+  padding:25px;
+  border-radius:18px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:30px;
+}
+
+.bottle{
+  font-size:50px;
+}
+
+/* FOOD GRID */
+
+.food-section{
+  background:white;
+  padding:25px;
+  border-radius:16px;
+  margin-bottom:30px;
+}
+
+.food-grid{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:20px;
+}
+
+.food-card{
+  border:1px solid #c7f0d8;
+  border-radius:14px;
+  padding:20px;
+  background:#f6fffa;
+}
+
+.food-card ul{
+  padding-left:20px;
+}
+
+/* SUPPLEMENTS */
+
+.supplement-section{
+  background:white;
+  padding:25px;
+  border-radius:16px;
+  margin-bottom:30px;
+}
+
+.supplement{
+  border:1px solid #ddd;
+  padding:15px;
+  border-radius:12px;
+  margin-top:15px;
+}
+
+.badge{
+  padding:3px 8px;
+  border-radius:8px;
+  font-size:12px;
+  margin-left:10px;
+}
+
+.green{
+  background:#d4f8e8;
+}
+
+.gray{
+  background:#eee;
+}
+
+.warning{
+  margin-top:15px;
+  padding:12px;
+  background:#fff4d6;
+  border-radius:10px;
+}
+
+/* TABLE */
+
+.table-section{
+  background:white;
+  padding:25px;
+  border-radius:16px;
+  margin-bottom:30px;
+}
+
+table{
+  width:100%;
+  border-collapse:collapse;
+}
+
+th, td{
+  padding:14px;
+  text-align:left;
+}
+
+thead{
+  background:#f2f4f8;
+}
+
+.highlight{
+  background:#eef5ff;
+}
+
+.age-badge{
+  background:#3b82f6;
+  color:white;
+  padding:5px 10px;
+  border-radius:8px;
+}
+
+/* GUIDELINES */
+
+.guidelines{
+  background:#fff6e5;
+  padding:20px;
+  border-radius:16px;
+}
+
+.guidelines ul{
+  padding-left:20px;
+}

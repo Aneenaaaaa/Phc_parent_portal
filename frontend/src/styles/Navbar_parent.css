@@ -1,0 +1,137 @@
+.parent-navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 35px;
+  background: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.08);
+  font-family: "Poppins", sans-serif;
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.logo-box {
+  width: 42px;
+  height: 42px;
+  background: linear-gradient(90deg, #4d8df6, #b44bf2);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 12px;
+}
+
+.logo-icon {
+  font-size: 22px;
+  color: #fff;
+}
+
+.title-box h2 {
+  font-size: 20px;
+  color: #0a1a4c;
+  margin: 0;
+}
+
+.title-box p {
+  font-size: 13px;
+  color: #4b5563;
+  margin: 0;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  padding: 8px 14px;
+  border-radius: 20px;
+  transition: 0.2s ease;
+  color: #0f1a30;
+  font-size: 15px;
+}
+
+.nav-item:hover {
+  background: #f3f4f6;
+}
+
+.nav-item.active {
+  background: linear-gradient(90deg, #4d8df6, #b44bf2);
+  color: white;
+  font-weight: 600;
+}
+
+.nav-icon {
+  font-size: 16px;
+}
+
+
+/* Keep all your existing styles exactly as they are */
+
+.notification-icon-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.unread-badge-nav {
+  position: absolute;
+  top: -7px;
+  right: -7px;
+  background-color: #ff4d4f; /* Modern Red */
+  color: white;
+  font-size: 10px;
+  font-weight: 700;
+  min-width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 1.5px solid #ffffff; /* Contrast border */
+  padding: 0 4px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.2);
+}
+
+/* Ensure active state doesn't hide the badge */
+.nav-item.active .unread-badge-nav {
+  border-color: #4d8df6; 
+}
+
+.bell-badge-wrapper {
+  position: relative;
+  display: inline-flex; /* Changed to inline-flex */
+  align-items: center;
+  justify-content: center;
+}
+
+.unread-dot {
+  position: absolute;
+  top: -10px;    /* Moved up slightly */
+  right: -10px;  /* Moved right slightly */
+  background-color: #ff4d4f !important; /* Force Red */
+  color: white !important;
+  font-size: 11px !important;
+  font-weight: bold;
+  
+  /* Ensure it has dimensions */
+  width: 18px;
+  height: 18px;
+  min-width: 18px;
+  
+  border-radius: 50%;
+  display: flex !important; /* Force display */
+  justify-content: center;
+  align-items: center;
+  z-index: 999; /* Ensure it is on top */
+  border: 2px solid white;
+}
